@@ -9,23 +9,64 @@
 Die Hörspielbox bietet eine kindgerechte Oberfläche mit großen Hörspielcovern und wenigen Bedienelementen. Sie ist für Touchscreens und den Einsatz im Kioskmodus gedacht, etwa auf einem Tablet oder einem geeigneten Echo Show. Die Hörspiele werden aus einer bestehenden Audiobookshelf-Bibliothek geladen. Die Anwendung läuft als eigener Docker-Container.
 
 ## Einblick
-
-<p align="center">
-  <img src="docs/screenshots/classic.webp" alt="Classic-Bibliothek der Hörspielbox" width="500">
-</p>
-
-| Classic mit Wiedergabe | Classic im Nachtmodus |
-| :---: | :---: |
-| <img src="docs/screenshots/classic-playing.webp" alt="Aktives Hörspiel im Classic Mode" width="350"> | <img src="docs/screenshots/classic-night.webp" alt="Classic Mode mit Sternenhimmel" width="350"> |
-| **Wiedergabe im Nachtmodus** | **Einschlaftimer und Einstellungen** |
-| <img src="docs/screenshots/classic-night-playing.webp" alt="Aktives Hörspiel im Nachtmodus" width="350"> | <img src="docs/screenshots/sleep-timer.webp" alt="Einschlaftimer und Mondmenü" width="350"> |
-| **CoverFlow** | **CoverFlow im Nachtmodus** |
-| <img src="docs/screenshots/coverflow.webp" alt="CoverFlow mit ausgewähltem Hörspiel" width="350"> | <img src="docs/screenshots/coverflow-night.webp" alt="CoverFlow mit Sternen" width="350"> |
-
-<p align="center">
-  <img src="docs/screenshots/starfield.webp" alt="Sternenhimmel mit Sternschnuppe" width="400"><br>
-  <em>Sternenhimmel mit gelegentlichen Sternschnuppen</em>
-</p>
+<div align="center">
+  <table>
+    <tr>
+      <th colspan="2">Classic-Bibliothek</th>
+    </tr>
+    <tr>
+      <td colspan="2" align="center">
+        <img src="docs/screenshots/classic.webp" alt="Classic-Bibliothek der Hörspielbox" width="500">
+      </td>
+    </tr>
+    <tr>
+      <th>Classic mit Wiedergabe</th>
+      <th>Classic im Nachtmodus</th>
+    </tr>
+    <tr>
+      <td align="center">
+        <img src="docs/screenshots/classic-playing.webp" alt="Aktives Hörspiel im Classic Mode" width="350">
+      </td>
+      <td align="center">
+        <img src="docs/screenshots/classic-night.webp" alt="Classic Mode mit Sternenhimmel" width="350">
+      </td>
+    </tr>
+    <tr>
+      <th>Wiedergabe im Nachtmodus</th>
+      <th>Einschlaftimer und Einstellungen</th>
+    </tr>
+    <tr>
+      <td align="center">
+        <img src="docs/screenshots/classic-night-playing.webp" alt="Aktives Hörspiel im Nachtmodus" width="350">
+      </td>
+      <td align="center">
+        <img src="docs/screenshots/sleep-timer.webp" alt="Einschlaftimer und Mondmenü" width="350">
+      </td>
+    </tr>
+    <tr>
+      <th>CoverFlow</th>
+      <th>CoverFlow im Nachtmodus</th>
+    </tr>
+    <tr>
+      <td align="center">
+        <img src="docs/screenshots/coverflow.webp" alt="CoverFlow mit ausgewähltem Hörspiel" width="350">
+      </td>
+      <td align="center">
+        <img src="docs/screenshots/coverflow-night.webp" alt="CoverFlow mit Sternen" width="350">
+      </td>
+    </tr>
+    <tr>
+      <th colspan="2">Animierter Sternenhimmel</th>
+    </tr>
+    <tr>
+      <td colspan="2" align="center">
+        <img src="docs/screenshots/starfield.webp" alt="Sternenhimmel mit Sternschnuppe" width="400">
+        <br>
+        <em>Sternenhimmel mit gelegentlichen Sternschnuppen</em>
+      </td>
+    </tr>
+  </table>
+</div>
 
 Die Screenshots zeigen eine Beispielbibliothek und teilweise die bisherige neutrale Überschrift. Hörspiele und Cover sind nicht Bestandteil des Programmpakets (die abgebildeten Cover sind in den Screenshots sichtbar).
 
