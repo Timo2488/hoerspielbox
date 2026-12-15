@@ -9,6 +9,7 @@
 Die Hörspielbox bietet eine kindgerechte Oberfläche mit großen Hörspielcovern und wenigen Bedienelementen. Sie ist für Touchscreens und den Einsatz im Kioskmodus gedacht, etwa auf einem Tablet oder einem geeigneten Echo Show. Die Hörspiele werden aus einer bestehenden Audiobookshelf-Bibliothek geladen. Die Anwendung läuft als eigener Docker-Container.
 
 ## Einblick
+
 <div align="center">
   <table>
     <tr>
@@ -56,13 +57,15 @@ Die Hörspielbox bietet eine kindgerechte Oberfläche mit großen Hörspielcover
       </td>
     </tr>
     <tr>
-      <th colspan="2">Animierter Sternenhimmel</th>
+      <th>⭐ Meine Lieblinge</th>
+      <th>Animierter Sternenhimmel</th>
     </tr>
     <tr>
-      <td colspan="2" align="center">
-        <img src="docs/screenshots/starfield.webp" alt="Sternenhimmel mit Sternschnuppe" width="400">
-        <br>
-        <em>Sternenhimmel mit gelegentlichen Sternschnuppen</em>
+      <td align="center">
+        <img src="docs/screenshots/favorites.webp" alt="Classic-Bibliothek mit Favoritenleiste" width="350">
+      </td>
+      <td align="center">
+        <img src="docs/screenshots/starfield.webp" alt="Sternenhimmel mit Sternschnuppe" width="350">
       </td>
     </tr>
   </table>
