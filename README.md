@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="icon.png" alt="Hörspielbox Logo" width="120">
+  <img src="header.png" alt="Hörspielbox Logo" width="auto">
 </p>
 
 # 🌈 (M)eine Hörspielbox!
